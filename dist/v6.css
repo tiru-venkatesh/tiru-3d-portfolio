@@ -1,0 +1,84 @@
+@font-face{font-family:Serif;src:url(bodoni-moda.woff)}
+body{--bg:#101110;--ink:#f4f4ee;background:var(--bg);color:var(--ink);transition:background .5s,color .5s}
+.day{--bg:#f7f6ed;--ink:#161711;--lime:#426400}
+.day .poster{background:radial-gradient(ellipse at 50% 68%,#aaa99c,#f7f6ed 70%)}
+.day h1,.day .kicker,.day .proposal{color:#161711}
+.day .intro{text-shadow:0 1px 5px white}
+.day #contact,.day .explore{background:#cdff45}
+.day #about{background:white}
+.day .pill,.day .cv{border-color:#1117}
+.day .pill:hover,.day .cv:hover{color:white}
+header,nav.open{background:color-mix(in srgb,var(--bg) 73%,transparent);backdrop-filter:blur(22px) saturate(150%);border-bottom:1px solid #89898925}
+#light{font:24px Arial}#sound{font:11px Mono}
+#glow{position:fixed;inset:0;pointer-events:none;z-index:9;background:radial-gradient(360px at var(--x,-500px) var(--y,-500px),#efffbd12,transparent)}
+#start{position:fixed;inset:0;z-index:99;background:black;animation:out .5s .8s both}
+#start .signature{top:50%;bottom:auto;translate:-50% -50%;animation:write .8s both}
+@keyframes out{to{opacity:0;visibility:hidden}}
+h1 b{display:inline-block;font-weight:400}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#person{transform:perspective(1100px) translate3d(var(--mx,0px),calc(var(--t,0)*8%),0) rotateY(calc(var(--ry,0deg) + var(--t,0)*-38deg)) scale(calc(1 + var(--t,0)*.24))}
+.paging{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.paging button{width:46px;height:46px;border-radius:50%;border:1px solid #8888;font-size:23px}
+.paging span{margin-right:auto}
+.grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-top:10px;padding-right:25vw}
+.tour .grid{scroll-snap-type:none}
+.card{flex:0 0 min(67vw,92vh);scroll-snap-align:start;text-align:left}
+.art{aspect-ratio:1.65}
+#story img,.track img{display:block;width:100%;max-width:800px;margin:20px 0}
+#story .stack{height:260px;display:grid;place-items:center;perspective:850px;margin:0;position:relative}
+.stack button{position:absolute;width:min(72%,310px);height:105px;background:linear-gradient(110deg,#646271ee,#201b35dd);box-shadow:0 8px 22px #0005;border:1px solid #ece1ff88;border-radius:14px;color:white;transform:translateY(calc(var(--i)*12px)) rotateX(56deg) rotateZ(-13deg);transition:transform .65s}
+.stack.open button{transform:translateY(calc(var(--i)*59px)) rotateX(54deg) rotateZ(-8deg)}
+.stack button:hover,.stack button:focus{background:#cdff45;color:black}
+#story output{display:block;margin:12px 0;font:14px/1.5 Mono}
+#story .simulation{height:125px;background:repeating-linear-gradient(90deg,#353e3d 0 1px,#131915 1px 10%);position:relative;overflow:hidden}
+.simulation i{display:block;width:56px;height:78px;position:absolute;border:1px solid;top:18%;animation:scan 4s infinite alternate}
+@keyframes scan{from{left:5%}to{left:77%}}
+.about h2 em,.studio em{font:italic 700 .78em/.98 Serif;letter-spacing:-.08em}
+.skills,.studio{display:grid;align-items:center;grid-template-columns:40% 1fr;gap:6vw}
+.skills{border-top:1px solid #8887}
+.skills p,.studio p{max-width:390px}
+#sky{height:clamp(340px,40vw,580px);position:relative;touch-action:pan-y}
+#sky canvas,#research canvas{position:absolute;inset:0;height:100%;pointer-events:none}
+#sky button{position:absolute;translate:-50% -50%;font:13px Mono;border:1px solid #849069;border-radius:30px;background:#f5f6ed;padding:8px 12px}
+#sky button.active,#sky button:hover{color:#121410;background:#cdff45;z-index:3}
+.track{padding:5vw 0 0 24px;border-left:1px solid #959889}
+.track summary{position:relative}
+.track summary:before{content:'';position:absolute;left:-30px;top:45%;background:#426400;border-radius:100%;width:11px;height:11px}
+.films{display:flex;gap:5%;perspective:1000px;padding:4vw 0}
+.films button{width:47%;font:12px Mono;text-transform:uppercase;transform:rotateY(15deg) rotateZ(-5deg);animation:float 4s ease infinite alternate;transition:transform .6s}
+.films button+button{transform:rotateY(-15deg) rotateZ(5deg);animation-delay:-3s}
+.films img{width:100%;display:block;border-radius:18px;border:1px solid #8886;margin-bottom:16px;box-shadow:0 20px 40px #0003}
+.films button:hover{transform:translateZ(60px)}
+@keyframes float{from{translate:0 -12px}to{translate:0 12px}}
+#film{width:auto;padding:50px 12px 12px}video{display:block;max-width:80vw;height:73svh}
+#research{position:relative;isolation:isolate;overflow:hidden}
+#research canvas{z-index:-1;opacity:.5}
+#contact .signature{position:static;display:block;translate:0;width:150px;filter:none;color:#141610;margin-top:36px}
+#contact a{display:inline-block;transition:translate .25s}
+#ask,#guide{position:fixed;bottom:18px;right:3vw;border:1px solid #ffffff45;background:#151612;color:#fafaf0;z-index:15;border-radius:28px;padding:12px 18px;font:13px Mono;box-shadow:0 8px 24px #0003}
+#ask:hover,#guide button:hover{color:#cdff45}
+#guide{width:min(94vw,370px);border-radius:18px;line-height:1.6;padding:20px}
+#guide>button{float:right;font-size:23px}
+#guide strong{font:36px Display}
+#guide .mono{color:#cdff45;font-size:10px}
+#guide form,#chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+#guide input{min-width:0;flex:1;padding:12px;border:0;border-radius:8px;font:14px Body}
+#guide form button,#chips button{padding:6px 9px;border:1px solid #8888;border-radius:9px}
+#log{max-height:36svh;overflow:auto;font:15px/1.5 Body}
+#log p{font-size:15px}#log a{color:#cdff45}
+#debug{position:fixed;bottom:8px;left:8px;background:#111;color:#cdff45;font:11px Mono;padding:10px;z-index:12}
+#contact{padding-bottom:90px}
+dialog[open],details[open]>p{animation:enter .42s both}
+@keyframes enter{from{opacity:0;transform:translateY(12px);filter:blur(5px)}}
+@media(max-width:1050px){nav{left:39%}.tools{gap:11px}}
+@media(max-width:760px){
+nav{left:50%}nav.open{background:var(--bg)}
+#sound{font-size:10px}.tools{gap:9px}.cv{padding:6px}#light{font-size:19px}
+.card{flex-basis:84vw}.art{aspect-ratio:1.2}.grid{padding-right:6vw;gap:4vw}
+.skills,.studio{grid-template-columns:1fr;padding-top:36px}.skills p{min-height:55px}
+.about h2{font-size:17vw}#sky button{font-size:11px;padding:7px}
+.films{margin:24px 0}
+#ask{bottom:7px;padding:7px 11px;font-size:11px}
+#home .intro{bottom:7%}.explore{bottom:7%}
+}
+.grid{--card:min(67vw,92vh);padding-right:calc(90vw - var(--card))}@media(max-width:760px){.grid{--card:84vw}}@media(min-width:761px) and (max-height:840px){.explore{bottom:11%}}@media(max-height:740px){.explore{bottom:12%}}

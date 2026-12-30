@@ -1,0 +1,34 @@
+#person{animation:none;transition:transform .32s cubic-bezier(.17,.76,.25,1)}
+#person.studio-shot{height:min(71svh,66vw);aspect-ratio:1122/1402;translate:-50% 0;mask-image:linear-gradient(black 74%,transparent 100%),linear-gradient(90deg,transparent,black 10%,black 90%,transparent);mask-composite:intersect}
+.face,.shutter{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.shutter{overflow:hidden}
+.studio-shot>.figure,#person:not(.studio-shot)>.face{display:none}
+.exposing>.face,.exposing>.figure{opacity:0}
+.poster>.signature{animation:none;bottom:7%;width:min(20vw,29vh);translate:-50% 0}
+.poster{background:radial-gradient(ellipse at 50% 70%,#373b33,#171917 56%,#0c0d0c 86%)}
+.halo{position:absolute;left:50%;translate:-50% 0;bottom:9%;width:min(54svh,49vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 34% 23%,#eeff97,#cdff45 52%,#98bb37);box-shadow:0 0 100px #ccff4514}
+.frames{position:absolute;left:5%;bottom:27%;display:flex;align-items:center;gap:10px}
+.frames button{border:1px solid #9998;border-radius:30px;height:36px;padding:0 14px;font:11px Mono;letter-spacing:.045em;text-transform:uppercase;background:#1113;backdrop-filter:blur(9px)}
+.frames #replay{font:21px Arial;width:36px;padding:0}
+.frames button:hover{background:#cdff45;color:#111}
+.frames span{margin-right:8px}
+.day .frames button{background:#ffffff80}
+#work h2 em{font:700 .84em/.92 Serif;letter-spacing:-.075em}
+#work .card{transition:opacity .35s}
+@media(hover:hover){.grid:has(.card:hover) .card:not(:hover){opacity:.63}}
+@media(max-height:730px) and (min-width:761px){.frames{bottom:31%}.intro p{font-size:16px}}
+@media(max-width:760px){
+#person.studio-shot{height:min(56svh,117vw);bottom:10%}
+.halo{width:min(44svh,88vw);bottom:15%}
+.poster>.signature{width:40vw;bottom:20%}
+.frames{bottom:auto;top:max(76px,11.3%);left:auto;right:5%;gap:5px}
+.frames button{height:27px;padding:0 8px;font-size:9px}
+.frames #replay{width:27px;font-size:16px}
+.frames span{margin-right:2px}
+.kicker{font-size:8px;top:max(85px,12.5%)}
+.kicker span{max-width:52vw}
+h1{top:max(117px,17%)}
+.intro{bottom:8%}
+}
+@media(max-width:380px){.kicker{font-size:7px;letter-spacing:0}}
+.halo{mask-image:linear-gradient(black 53%,transparent 79%)}.day .poster>.signature{color:#cdff45}@media(prefers-reduced-motion:reduce){#replay{display:none}}

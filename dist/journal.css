@@ -1,0 +1,25 @@
+.journal{margin-top:clamp(72px,9vw,158px)}
+.spread,.shelf{display:grid;gap:5vw;grid-template-columns: .9fr 1.1fr}
+.spread h3{font-size:clamp(55px,6.6vw,130px);margin:0 0 24px;line-height:.95}
+.spread h3 em{font:700 .73em/1 Serif;letter-spacing:-.07em}
+.spread p,.rows p,.shelf p{max-width:62ch;font-size:clamp(16px,1.28vw,22px);text-wrap:pretty}
+.spread .lead{font-size:clamp(23px,2.1vw,40px)}
+.spread a,.shelf a{display:inline-block;font-weight:700;border-bottom:1px solid;padding-bottom:4px;margin-top:12px}
+.selects{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+#studyChoices{margin-top:0}
+.selects button{font:13px Mono;border:1px solid #8888;padding:12px 17px;border-radius:40px}
+.selects button[aria-pressed=true]{background:#cdff45;color:#111;border-color:transparent}
+.journal h4{font:700 clamp(24px,2.3vw,45px)/1.15 Body;letter-spacing:-.05em;margin:0 0 18px;text-wrap:balance}
+.journal blockquote{margin:28px 0;padding-left:22px;border-left:2px solid var(--lime);font-size:clamp(19px,1.55vw,29px);line-height:1.4;letter-spacing:-.025em}
+.shelf{grid-template-columns:repeat(3,1fr);gap:36px 4vw;margin-bottom:44px}
+.shelf small{display:block;font:12px Mono;text-transform:uppercase;color:var(--lime);margin-bottom:18px}
+.shelf article{border-bottom:1px solid #8887;padding-bottom:28px}
+.rows{margin:42px 0}
+.rows p{display:grid;grid-template-columns: .9fr 1.1fr;gap:5vw;border-top:1px solid #8887;padding:24px 0;max-width:none;margin:0}
+.rows b{font-size:clamp(21px,2vw,36px);line-height:1.3;letter-spacing:-.04em}
+#vision{background:#e9e9df;color:#161711;--lime:#426400}
+.endline{margin-top:38px;opacity:.7}
+#journey,#toolkit,#milestones{scroll-margin-top:24px}
+@media(min-width:761px) and (max-width:1140px){nav{gap:1.45vw;font-size:13px;left:38%}.tools{gap:9px}.cv{padding:8px 14px}}
+@media(max-width:900px){.shelf{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.spread,.rows p,.shelf{grid-template-columns:1fr;gap:15px}.shelf{gap:29px}.selects button{padding:10px 11px;font-size:12px}.spread h3{font-size:15vw}.rows p{gap:8px}.endline{font-size:10px}}
